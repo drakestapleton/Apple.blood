@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="media/brand/banner.webp" alt="Apple.blood: an electrified blood drop with a blue Omega core. LLMs on Apple Silicon, compiled by Omega." width="100%">
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="media/hub/head-apple-light.webp"><source media="(prefers-color-scheme: dark)" srcset="media/hub/head-apple.webp"><img src="media/hub/head-apple.webp" width="100%" alt="Apple.blood: LLMs on Apple Silicon, compiled by Omega. Its drop hops on a chip."></picture></p>
+
+<p align="center"><a href="https://github.com/drakestapleton/cuda.blood">CUDA</a> &nbsp;·&nbsp; <a href="https://github.com/drakestapleton/AMD.blood">AMD</a> &nbsp;·&nbsp; <a href="https://github.com/drakestapleton/Intel.blood">Intel</a> &nbsp;·&nbsp; <b>Apple</b> &nbsp;·&nbsp; <a href="https://github.com/drakestapleton/ARM.blood">ARM</a> &nbsp;·&nbsp; <a href="https://github.com/drakestapleton/x86.blood">x86</a> &nbsp;·&nbsp; <a href="https://github.com/drakestapleton/SPIR.blood">SPIR</a> &nbsp;·&nbsp; <a href="https://github.com/drakestapleton/WebGPU.blood">WebGPU</a><br><a href="https://github.com/drakestapleton">All my projects</a></p>
 <p align="center">
   <img src="media/brand/badge-license.png" alt="License: MIT" height="28">
   <a href="https://github.com/drakestapleton/omega-mv"><img src="media/brand/badge-compiler.png" alt="Compiler: Omega" height="28"></a>
@@ -83,8 +83,8 @@ flowchart LR
 - [upstream/](upstream/) and [upstream_gguf/](upstream_gguf/): the 22 `.blood` files, unmodified. The build checks each one against [UPSTREAM_SHA256.txt](UPSTREAM_SHA256.txt).
 - [kernels/](kernels/): the six tuned Metal shader files, the same text that Omega 2.1.7 packs into the program.
 - [receipts/](receipts/): the M2 measurements.
-- [The 38-second showcase video](https://github.com/drakestapleton/CUDA.blood/blob/main/media/omega_vs_blood.mp4), rendered in Omega.
-- [media/brand/](media/brand/): this page's art, drawn in Omega ([build.sh](media/brand/src/build.sh)).
+- [The 38-second showcase video](https://github.com/drakestapleton/CUDA.blood/blob/main/media/omega_vs_blood.mp4), rendered in Omegese.
+- [media/brand/](media/brand/): this page's art, drawn in Omegese ([build.sh](media/brand/src/build.sh)).
 
 <img src="media/brand/header-license.png" alt="" width="100%">
 
