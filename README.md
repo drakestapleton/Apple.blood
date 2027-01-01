@@ -14,6 +14,8 @@
 
 Omega compiles the `blood.cpp` LLM engine by Hemant Kumar, its 22 `.blood` files exactly as published, straight into one 330 KB program for Apple Silicon. It runs Llama 3.2 3B on the Metal GPU of an 8 GB MacBook Air, with 16 agents at once.
 
+The GPU work runs on Omega's tuned versions of blood.cpp's Metal shaders, so the speed rows compare those with the originals.
+
 <img src="media/brand/header-serve.png" alt="" width="100%">
 
 ## Run it
