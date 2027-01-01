@@ -70,7 +70,7 @@ fn main to int
   sb_str view c_n1
   set_pen 244 248 251 255
   draw_sbuf F_MONO_HDR 40 288 0
-  set_pen 232 8 28 255
+  set_pen 142 156 170 255
   pill 256 483
   set_pen 255 255 255 70
   fill_rect 256 262 453 5
@@ -112,7 +112,7 @@ fn main to int
   sb_str view c_n1
   set_pen 244 248 251 255
   draw_sbuf F_MONO_HDR 40 504 0
-  set_pen 232 8 28 255
+  set_pen 142 156 170 255
   pill 472 482
   set_pen 255 255 255 70
   fill_rect 256 478 452 5
@@ -152,7 +152,7 @@ fn main to int
   sb_str view c_n1
   set_pen 244 248 251 255
   draw_sbuf F_MONO_HDR 40 720 0
-  set_pen 232 8 28 255
+  set_pen 142 156 170 255
   pill 688 590
   set_pen 255 255 255 70
   fill_rect 256 694 560 5
@@ -185,7 +185,7 @@ fn main to int
   sb_str view c_n1
   set_pen 244 248 251 255
   draw_sbuf F_MONO_HDR 40 936 0
-  set_pen 232 8 28 255
+  set_pen 142 156 170 255
   pill 904 469
   set_pen 255 255 255 70
   fill_rect 256 910 439 5
