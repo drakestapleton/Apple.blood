@@ -6,6 +6,12 @@ render/ and media/brand/src/ draw this page's art in Omega. They come from
 CUDA.blood by the same author, under the same license.
 
 SEPARATELY LICENSED
-The scoreboard on this page was measured by compiling blood.cpp, unmodified at
+upstream/ holds blood.cpp, unmodified at
 b725c792a00561ce2406c39f865bef27572a77e1, Copyright (c) 2026 Hemant, MIT License.
-https://github.com/Heman10x-NGU/blood.cpp
+https://github.com/Heman10x-NGU/blood.cpp   License text: upstream/LICENSE
+
+kernels/ holds Metal shaders tuned from the ones in blood.cpp, same copyright
+and license. License text: kernels/LICENSE.blood.cpp
+
+upstream_gguf/ holds the gguf package from the Blood language, MIT License.
+License text: upstream_gguf/LICENSE

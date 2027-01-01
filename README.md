@@ -20,12 +20,16 @@ The GPU work runs on Omega's tuned versions of blood.cpp's Metal shaders, so the
 
 ## Run it
 
-On an Apple Silicon Mac. The study and its script live in the CUDA.blood repo:
+On an Apple Silicon Mac, with a Llama 3.2 3B Instruct Q4_0 `.gguf` file:
 
 ```sh
-git clone https://github.com/drakestapleton/CUDA.blood && cd CUDA.blood
-./repro.sh --bench --download-model
+git clone https://github.com/drakestapleton/Apple.blood && cd Apple.blood
+sh build.sh    # fetches the Omega compiler once, then builds out/apple-blood
+sh check.sh    # opens the GPU and checks every Metal kernel
+out/apple-blood generate /path/to/model.gguf --prompt "The capital of France is" -n 64 --temp 0
 ```
+
+To repeat the speed comparison below, run `./repro.sh --bench --download-model` in [CUDA.blood](https://github.com/drakestapleton/CUDA.blood).
 
 <img src="media/brand/header-scoreboard.png" alt="" width="100%">
 
@@ -59,7 +63,7 @@ Measured 2026-12-27 with the Omega 2.1 build. Token for token, the output matche
 |---|---|---:|---:|
 | Llama 3.2 3B Instruct, Q4_0 | Apple M2, 10-core GPU | 8 and 16 | 3,072 tokens |
 
-Checked 2026-12-31: Omega 2.1.7 compiles the same 22 files into a program of the same size, 330,432 bytes. Its first run on a Mac is up next.
+Checked 2026-12-31: Omega 2.1.7 compiles the same 22 files into a program of the same size, 330,432 bytes, and two builds are identical. That was built on Linux. Its first run on a Mac is up next.
 
 <img src="media/brand/header-how.png" alt="" width="100%">
 
@@ -76,6 +80,9 @@ flowchart LR
 
 ## More
 
+- [upstream/](upstream/) and [upstream_gguf/](upstream_gguf/): the 22 `.blood` files, unmodified. The build checks each one against [UPSTREAM_SHA256.txt](UPSTREAM_SHA256.txt).
+- [kernels/](kernels/): the six tuned Metal shader files, the same text that Omega 2.1.7 packs into the program.
+- [receipts/](receipts/): the M2 measurements.
 - [The 38-second showcase video](https://github.com/drakestapleton/CUDA.blood/blob/main/media/omega_vs_blood.mp4), rendered in Omega.
 - [media/brand/](media/brand/): this page's art, drawn in Omega ([build.sh](media/brand/src/build.sh)).
 
