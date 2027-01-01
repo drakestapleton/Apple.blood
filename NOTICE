@@ -1,0 +1,11 @@
+Apple.blood
+Copyright (c) 2026 Drake Stapleton <drake@aienos.com>
+License: MIT (see LICENSE).
+
+render/ and media/brand/src/ draw this page's art in Omega. They come from
+CUDA.blood by the same author, under the same license.
+
+SEPARATELY LICENSED
+The scoreboard on this page was measured by compiling blood.cpp, unmodified at
+b725c792a00561ce2406c39f865bef27572a77e1, Copyright (c) 2026 Hemant, MIT License.
+https://github.com/Heman10x-NGU/blood.cpp
