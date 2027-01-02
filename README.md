@@ -83,8 +83,11 @@ flowchart LR
 - [upstream/](upstream/) and [upstream_gguf/](upstream_gguf/): the 22 `.blood` files, unmodified. The build checks each one against [UPSTREAM_SHA256.txt](UPSTREAM_SHA256.txt).
 - [kernels/](kernels/): the six tuned Metal shader files, the same text that Omega 2.1.7 packs into the program.
 - [receipts/](receipts/): the M2 measurements.
-- [The 38-second showcase video](https://github.com/drakestapleton/CUDA.blood/blob/main/media/omega_vs_blood.mp4), rendered in Omegese.
 - [media/brand/](media/brand/): this page's art, drawn in Omegese ([build.sh](media/brand/src/build.sh)).
+
+The 38-second showcase video, rendered in Omegese:
+
+https://github.com/user-attachments/assets/85346ac3-1e65-48d1-91e8-436544eb6b25
 
 <img src="media/brand/header-license.png" alt="" width="100%">
 
